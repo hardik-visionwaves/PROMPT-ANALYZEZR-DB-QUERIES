@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="add-prompt-importance-column" author="Ops User">
+        <comment>Add an IMPORTANCE field to PROMPT.</comment>
+        <sql><![CDATA[
+ALTER TABLE PROMPT
+  ADD COLUMN IMPORTANCE INT NULL COMMENT 'Importance of the prompt';
+]]></sql>
+    </changeSet>
+
+</databaseChangeLog>
